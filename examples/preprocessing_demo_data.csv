@@ -1,0 +1,9 @@
+age,income,city,purchased,department,experience_years
+25,50000,Istanbul,yes,Sales,2
+,60000,Ankara,no,Engineering,5
+35,,Istanbul,yes,Sales,
+40,80000,Izmir,,Marketing,10
+29,55000,,no,Engineering,3
+52,120000,Bursa,yes,,18
+31,70000,Ankara,no,Marketing,6
+,65000,Istanbul,yes,Sales,4
